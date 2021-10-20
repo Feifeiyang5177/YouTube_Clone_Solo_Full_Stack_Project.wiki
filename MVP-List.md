@@ -1,4 +1,4 @@
-YaTube is a Youtube clone Fullstack project. Youtube is the most popular video media that allow users to post, view, like, comment, subscribe views and creators. 
+YaTube is a Youtube clone full stack project. Youtube is the most popular video media that allows users to post, view, like, comment, subscribe videos and creators. 
 
 1. Hosting on Heroku (10/30/2021 )
 2. New account creation, login(10/31/2021, 2 days)
