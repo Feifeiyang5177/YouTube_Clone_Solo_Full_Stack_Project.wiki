@@ -1,6 +1,6 @@
 YaTube is a Youtube clone full stack project. Youtube is the most popular video media that allows users to post, view, like, comment, subscribe videos and creators. 
 
-1. Hosting on Heroku (10/29/2021 )
+#Hosting on Heroku (10/29/2021 )
 2. New account creation, login(10/30/2021, 2 days)
 
 Users can sign up, sign in, log out
