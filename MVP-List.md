@@ -5,9 +5,12 @@ YaTube is a Youtube clone full stack project. Youtube is the most popular video 
 
 Users can sign up, sign in, log out
 Users can't use certain features without logging in (likes or comments on videos)
+
 3. Upload Videos & Playback  (11/01/2021, 2 days)
 Logged in users can upload videos
+
 Videos can be played for both logged in and non login users
+
 4. Likes (11/03/2021, 2 days)
 Logged in users can 'like' and comment on videos 
 Logged in users can 'unlike' videos
