@@ -1,9 +1,8 @@
-{
-
-    entities 
-           {
+{ 
+  entities {
 
     videos: { 
+
       1: {
         id: 1,
         title: "Birthday Songs",
@@ -37,21 +36,14 @@
            userId: 8,
         }
     }  
-},
+}, 
   ui:  {
-
     loading: true/false,
-
   },
 
   errors: {
-
     login: ["Incorrect username/password combination"],
-
     comments: ["Comment body cannot be blank"],
-
   },
-
   session: { currentUserId: 1 }
-
 }
