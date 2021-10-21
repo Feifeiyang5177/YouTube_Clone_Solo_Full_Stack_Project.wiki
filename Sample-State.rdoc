@@ -14,6 +14,7 @@
         userId: 6,
       },
     },
+
     users: {
       1: {
         id: 1,
@@ -24,12 +25,14 @@
         username: "ya_ube"
       }
     },
+
     likes: {
         1: {
            id: 1, 
            userId: 7,
         }
-    }
+    },
+
     comments: {
         1: {
            id: 1, 
@@ -45,5 +48,6 @@
     login: ["Incorrect username/password combination"],
     comments: ["Comment body cannot be blank"],
   },
+
   session: { currentUserId: 1 }
 }
