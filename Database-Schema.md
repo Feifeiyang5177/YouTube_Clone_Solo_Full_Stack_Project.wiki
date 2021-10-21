@@ -7,8 +7,8 @@
 | email           | string    | not null, indexed, unique  |  
 | password_digest | string    | not null                   |   
 | session_token   | string    | not null, indexed, unique  |   
-| created_at      | datetime  | not null                   |   
-| updated_at      | datetime  | not null                   |
+| created_at      | date time | not null                   |   
+| updated_at      | date time | not null                   |
 
 - index on username, unique: true
 - index on email, unique: true
@@ -20,19 +20,21 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |  
 | user_id     | integer   | not null, indexed, foreign key | 
-| created_at  | datetime  | not null                       |  
-| updated_at  | datetime  | not null                       | 
+| created_at  | date time | not null                       |  
+| updated_at  | date time | not null                       | 
 - user_id references users
 - index on [:user_id], unique: true
-// only loggedin users can like and unlike videos.
+
+// only logged in users can like and unlike videos.
 
 # comments
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |  
 | user_id     | integer   | not null, indexed, foreign key | 
-| created_at  | datetime  | not null                       |  
-| updated_at  | datetime  | not null                       | 
+| created_at  | date time | not null                       |  
+| updated_at  | date time | not null                       | 
 - user_id references users
 - index on [:user_id], unique: true
-// only loggedin users can comment on vidoes.
+
+// only logged in users can comment on videos.
