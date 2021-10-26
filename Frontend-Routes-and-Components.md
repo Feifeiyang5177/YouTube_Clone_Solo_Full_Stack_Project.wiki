@@ -1,1 +1,13 @@
-Welcome to Frontend Routes and Components page!
+
+*  /login
+* * SessionForm
+* /signup
+* * SessionForm
+* /users/:userId
+* * ProfileComponent
+* /videos/new
+* * VideoUploadingForm
+* /videos/:videoId
+* * VideoShow
+* /videos
+* * VideoIndex
