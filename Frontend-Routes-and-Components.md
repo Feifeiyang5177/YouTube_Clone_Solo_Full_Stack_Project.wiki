@@ -1,13 +1,24 @@
 
 *  `/login`
-* * SessionForm
+
+    * SessionForm
+
 * `/signup`
-* * SessionForm
+
+    * SessionForm
+
 * `/users/:userId`
-* * ProfileComponent
+
+    * ProfileComponent
+
 * `/videos/new`
-* * VideoUploadingForm
+
+    * VideoUploadingForm
+
 * `/videos/:videoId`
-* * VideoShow
+
+    * VideoShow
+
 * `/videos`
-* * VideoIndex
+
+   *  VideoIndex
