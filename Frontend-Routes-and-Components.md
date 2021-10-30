@@ -1,13 +1,13 @@
 
-*  /login
+*  `/login`
 * * SessionForm
-* /signup
+* `/signup`
 * * SessionForm
-* /users/:userId
+* `/users/:userId`
 * * ProfileComponent
-* /videos/new
+* `/videos/new`
 * * VideoUploadingForm
-* /videos/:videoId
+* `/videos/:videoId`
 * * VideoShow
-* /videos
+* `/videos`
 * * VideoIndex
