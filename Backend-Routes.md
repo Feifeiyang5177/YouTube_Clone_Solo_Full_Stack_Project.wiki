@@ -3,12 +3,14 @@
 
 # API Endpoints
 ## user
-- GET /api/users  (returns the user information of posted videos, likes, and comments for the User Search feature)
 - POST /api/users (sign up)
 
 ## session
 - POST /api/session (log in)
 - DELETE /api/session (log out)
+
+## videos
+- 
 
 ## likes
 - POST /api/likes (like a video)
