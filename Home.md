@@ -1,4 +1,6 @@
 Welcome to the FullStack_Project wiki!
+YaTube is a Youtube clone full stack project. Youtube is the most popular video media that allows users to post, view, like, comment, subscribe videos and creators.
+
 # YaTube Design Document
 1. [MVP List](https://github.com/Feifeiyang5177/FullStack_Project/wiki/MVP-List)
 2. [Database Schema](https://github.com/Feifeiyang5177/FullStack_Project/wiki/Database-Schema)
