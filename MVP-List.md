@@ -1,4 +1,3 @@
-YaTube is a Youtube clone full stack project. Youtube is the most popular video media that allows users to post, view, like, comment, subscribe videos and creators. 
 
 ## 1. Backend Building and User Auth (10/30/2021, 3 days)
 - Users can sign up, sign in, log out
