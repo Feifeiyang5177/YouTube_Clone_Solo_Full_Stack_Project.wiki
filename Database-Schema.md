@@ -14,16 +14,30 @@
 - index on email, unique: true
 - index on session_token, unique: true
 
+# videos
+
+| column name     | data type | details                    |   
+|-----------------|-----------|----------------------------|
+| id              | integer   | not null, primary key      |   
+| title           | string    | not null                   |  
+| description     | text      | not null                   |  
+| creator Id      | integer   | not null, foreign key      |    
+| created_at      | date time | not null                   |   
+| updated_at      | date time | not null                   |
+
+- index on creator id.
+
+
 # likes
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |  
-| user_id     | integer   | not null, indexed, foreign key | 
+| video_id    | integer   | not null, indexed, foreign key | 
 | created_at  | date time | not null                       |  
 | updated_at  | date time | not null                       | 
 - user_id references users
-- index on [:user_id], unique: true
+- index on [:video_id], unique: true
 
 // only logged in users can like and unlike videos.
 
@@ -31,7 +45,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |  
-| user_id     | integer   | not null, indexed, foreign key | 
+| video_id    | integer   | not null, indexed, foreign key | 
 | created_at  | date time | not null                       |  
 | updated_at  | date time | not null                       | 
 - user_id references users
