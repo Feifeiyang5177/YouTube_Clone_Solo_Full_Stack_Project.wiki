@@ -21,7 +21,7 @@
 | id              | integer   | not null, primary key      |   
 | title           | string    | not null                   |  
 | description     | text      | not null                   |  
-| creator Id      | integer   | not null, foreign key      |    
+| creator_id      | integer   | not null, foreign key      |    
 | created_at      | date time | not null                   |   
 | updated_at      | date time | not null                   |
 
