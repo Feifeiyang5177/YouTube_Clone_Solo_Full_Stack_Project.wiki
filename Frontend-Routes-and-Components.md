@@ -11,10 +11,6 @@
 
     * ProfileComponent
 
-* `/videos/new`
-
-    * VideoUploadingForm
-
 * `/videos/:videoId`
 
     * VideoShow
