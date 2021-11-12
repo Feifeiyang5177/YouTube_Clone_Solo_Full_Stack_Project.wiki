@@ -27,28 +27,3 @@
 
 - index on creator id.
 
-
-# likes
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |  
-| video_id    | integer   | not null, indexed, foreign key | 
-| created_at  | date time | not null                       |  
-| updated_at  | date time | not null                       | 
-- user_id references users
-- index on [:video_id], unique: true
-
-// only logged in users can like and unlike videos.
-
-# comments
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |  
-| video_id    | integer   | not null, indexed, foreign key | 
-| created_at  | date time | not null                       |  
-| updated_at  | date time | not null                       | 
-- user_id references users
-- index on [:user_id], unique: true
-
-// only logged in users can comment on videos.
