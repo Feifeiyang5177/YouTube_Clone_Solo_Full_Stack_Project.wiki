@@ -24,6 +24,6 @@
 | creator_id      | integer   | not null, foreign key      |    
 | created_at      | date time | not null                   |   
 | updated_at      | date time | not null                   |
-
+| view_count      | integer   | not null     |    
 - index on creator id.
 
