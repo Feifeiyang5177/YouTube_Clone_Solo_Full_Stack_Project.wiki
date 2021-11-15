@@ -17,7 +17,7 @@
 - Logged in users can 'unlike' videos
 - Logged in Users can comment on videos
 
-## 5. Bonus features: Video Uploading
+## 5. Bonus Features: Video Uploading
 - Logged in users can upload videos
 
 ## 6. Production README (11/11/2021, 1 day)
